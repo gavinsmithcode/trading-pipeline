@@ -3,4 +3,5 @@ python-dotenv
 snowflake-connector-python
 dbt-core
 dbt-snowflake
-pytest
+pytestfastapi
+uvicorn
