@@ -17,3 +17,22 @@ models:
           - not_null
           - accepted_values:
               values: ['GBPUSD', 'GBPEUR', 'GBPJPY', 'GBPCHF']
+
+  - name: fct_daily_returns
+    description: Daily close-to-close return per symbol
+    columns:
+      - name: price_id
+        data_tests:
+          - unique
+          - not_null
+      - name: close_price
+        data_tests:
+          - not_null
+
+  - name: fct_moving_averages
+    description: 7-day and 30-day moving averages of closing price, in trading days
+    columns:
+      - name: price_id
+        data_tests:
+          - unique
+          - not_null
