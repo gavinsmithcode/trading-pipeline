@@ -1,0 +1,10 @@
+.venv/
+.env
+keys/
+__pycache__/
+market_dbt/target/
+market_dbt/logs/
+market_dbt/dbt_packages/
+airflow/logs/
+airflow/.env
+node_modules/
