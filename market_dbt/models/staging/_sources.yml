@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    database: MARKET_DB
+    schema: RAW
+    tables:
+      - name: fx_rates
+        description: Daily ECB exchange rates from Frankfurter, one row per date and currency
+      - name: stock_prices
+        description: Daily stock prices from Alpha Vantage (loaded on Sunday)

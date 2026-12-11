@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: fct_fx_daily_change
+    description: Daily FX rate and percentage change versus the previous working day
+    columns:
+      - name: fx_rate_id
+        description: Currency pair and date, unique per row
+        data_tests:
+          - unique
+          - not_null
+      - name: rate
+        data_tests:
+          - not_null
+      - name: currency_pair
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['GBPUSD', 'GBPEUR', 'GBPJPY', 'GBPCHF']

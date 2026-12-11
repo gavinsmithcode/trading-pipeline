@@ -1,0 +1,29 @@
+[0m20:00:18.027610 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xf737caf41d30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xf737cce5cb90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xf737c98a39d0>]}
+
+
+============================== 20:00:18.031518 | 614bd1ac-26d0-440c-ac68-8c22128a6ba3 ==============================
+[0m20:00:18.031518 [info ] [MainThread]: Running with dbt=1.12.8
+[0m20:00:18.031830 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'write_json': 'True', 'cache_selected_only': 'False', 'static_parser': 'True', 'partial_parse': 'True', 'maximum_seed_size_mib': '1', 'version_check': 'True', 'no_print': 'None', 'debug': 'False', 'quiet': 'False', 'warn_error': 'None', 'invocation_command': 'dbt init market_dbt --skip-profile-setup', 'log_path': 'logs', 'hints_enabled': 'True', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'empty': 'None', 'fail_fast': 'False', 'profiles_dir': '/home/gavjm/.dbt', 'target_path': 'None', 'use_colors': 'True', 'log_format': 'default'}
+[0m20:00:18.046424 [info ] [MainThread]: Creating dbt configuration folder at /home/gavjm/.dbt
+[0m20:00:18.048436 [debug] [MainThread]: Starter project path: /home/gavjm/code/market-pipeline/.venv/lib/python3.14/site-packages/dbt/include/starter_project
+[0m20:00:18.053745 [info ] [MainThread]: Your new dbt project "market_dbt" was created!
+Initialized new project in /home/gavjm/code/market-pipeline/market_dbt/market_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m20:00:18.054931 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.0717508, "process_in_blocks": "108176", "process_kernel_time": 0.183449, "process_mem_max_rss": "120216", "process_out_blocks": "64", "process_user_time": 0.761714}
+[0m20:00:18.055219 [debug] [MainThread]: Command `dbt init` succeeded at 20:00:18.055170 after 0.07 seconds
+[0m20:00:18.055418 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xf737c9912c40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xf737c991b650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xf737c96e2470>]}
+[0m20:00:18.055628 [debug] [MainThread]: Flushing usage events
+[0m20:00:20.551687 [debug] [MainThread]: An error was encountered while trying to flush usage events
